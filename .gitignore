@@ -1,0 +1,17 @@
+# Frontend dependencies & builds
+node_modules/
+dist/
+build/
+.next/
+
+# Backend virtual environments & cache
+cache.db
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+_.env.example
+
+# Environment secrets
+.env
